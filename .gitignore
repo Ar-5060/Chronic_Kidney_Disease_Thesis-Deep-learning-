@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large / regenerated files (uncomment if you push to GitHub)
+# 01_Data/raw/
+# 03_Experiments/saved_models/
+# 03_Experiments/predictions/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

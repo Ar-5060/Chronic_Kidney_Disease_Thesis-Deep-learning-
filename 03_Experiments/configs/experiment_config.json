@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "nhanes_min_age": 18,
+  "label_rule": "ckd_risk = 1 if eGFR < 60 or ACR >= 30 mg/g",
+  "screening_target_recall": 0.80,
+  "models": {
+    "LogisticRegression": {"max_iter": 2000, "class_weight": "balanced"},
+    "RandomForest": {"n_estimators": 300, "min_samples_leaf": 2, "class_weight": "balanced"},
+    "XGBoost": {"n_estimators": 300, "max_depth": 4, "learning_rate": 0.05, "subsample": 0.8, "colsample_bytree": 0.8},
+    "MLP": {"hidden_layer_sizes": [64, 32], "alpha": 0.001, "max_iter": 500},
+    "DNN": {"hidden_layers": [128, 64, 32], "dropout": 0.3, "lr": 0.001, "weight_decay": 0.0001, "batch_size": 128, "max_epochs": 200, "patience": 20},
+    "TabNet": {"n_d": 16, "n_a": 16, "n_steps": 4, "gamma": 1.5, "lr": 0.02, "batch_size": 256, "virtual_batch_size": 128, "max_epochs": 200, "patience": 20}
+  }
+}

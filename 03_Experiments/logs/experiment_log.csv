@@ -1,0 +1,49 @@
+timestamp,notebook,dataset,model,cv_roc_auc,cv_roc_auc_sd,test_roc_auc,test_pr_auc,test_recall,test_specificity,test_f1,test_brier,note
+2026-11-27 18:06:44,02_Baseline_ML_Models,NHANES,Logistic Regression,0.7991,0.0148,0.7998,0.5704,0.6871,0.766,0.5006,0.1719,threshold 0.5
+2026-11-27 18:06:44,02_Baseline_ML_Models,NHANES,Random Forest,0.8084,0.0157,0.8071,0.5664,0.517,0.8992,0.5241,0.1274,threshold 0.5
+2026-11-27 18:06:44,02_Baseline_ML_Models,NHANES,XGBoost,0.8053,0.019,0.8107,0.5882,0.6361,0.8292,0.5282,0.1463,threshold 0.5
+2026-11-27 18:06:44,02_Baseline_ML_Models,UCI,Logistic Regression,0.9996,0.0009,1.0,1.0,0.96,1.0,0.9796,0.0123,threshold 0.5
+2026-11-27 18:06:44,02_Baseline_ML_Models,UCI,Random Forest,0.999,0.0015,1.0,1.0,1.0,1.0,1.0,0.0112,threshold 0.5
+2026-11-27 18:06:44,02_Baseline_ML_Models,UCI,XGBoost,0.9969,0.0044,1.0,1.0,1.0,1.0,1.0,0.0038,threshold 0.5
+2026-11-27 18:08:53,03_Deep_Learning_Models,NHANES,MLP,0.7965,0.0234,0.813,0.5829,0.3503,0.9661,0.4661,0.1099,threshold 0.5
+2026-11-27 18:08:53,03_Deep_Learning_Models,NHANES,DNN,0.8119,0.0132,0.8149,0.5906,0.6973,0.7893,0.5263,0.1637,threshold 0.5
+2026-11-27 18:08:53,03_Deep_Learning_Models,NHANES,TabNet,0.785,0.015,0.8043,0.5759,0.7041,0.7652,0.5092,0.1767,threshold 0.5
+2026-11-27 18:08:53,03_Deep_Learning_Models,UCI,MLP,0.9988,0.0014,0.9973,0.9985,0.98,0.9,0.9608,0.0996,threshold 0.5
+2026-11-27 18:08:53,03_Deep_Learning_Models,UCI,DNN,1.0,0.0,1.0,1.0,0.96,1.0,0.9796,0.0126,threshold 0.5
+2026-11-27 18:08:53,03_Deep_Learning_Models,UCI,TabNet,0.9904,0.0113,0.9953,0.9975,0.86,1.0,0.9247,0.0698,threshold 0.5
+2026-11-27 18:12:55,05_Feature_Ablation_BUN,NHANES - No BUN,Logistic Regression,0.7896,0.0178,0.785,0.5402,0.7007,0.7517,0.4964,0.1794,ablation
+2026-11-27 18:12:55,05_Feature_Ablation_BUN,NHANES - No BUN,Random Forest,0.7962,0.0216,0.8015,0.5404,0.5306,0.8834,0.5157,0.1319,ablation
+2026-11-27 18:12:55,05_Feature_Ablation_BUN,NHANES - No BUN,XGBoost,0.794,0.0218,0.803,0.5522,0.6565,0.8111,0.523,0.153,ablation
+2026-11-27 18:12:55,05_Feature_Ablation_BUN,NHANES - No BUN,MLP,0.7895,0.0187,0.8043,0.5474,0.3061,0.9691,0.4235,0.1145,ablation
+2026-11-27 18:12:55,05_Feature_Ablation_BUN,NHANES - No BUN,DNN,0.8033,0.0178,0.8023,0.5611,0.7041,0.7728,0.5156,0.1662,ablation
+2026-11-27 18:12:55,05_Feature_Ablation_BUN,NHANES - No BUN,TabNet,0.7704,0.0175,0.7826,0.5196,0.7313,0.7141,0.4837,0.188,ablation
+2026-11-27 18:12:55,05_Feature_Ablation_BUN,NHANES - No lab tests,Logistic Regression,0.7713,0.0133,0.7741,0.4826,0.7279,0.7216,0.4875,0.1894,ablation
+2026-11-27 18:12:55,05_Feature_Ablation_BUN,NHANES - No lab tests,Random Forest,0.768,0.0189,0.788,0.4806,0.5714,0.8563,0.5145,0.1428,ablation
+2026-11-27 18:12:55,05_Feature_Ablation_BUN,NHANES - No lab tests,XGBoost,0.7669,0.017,0.785,0.4805,0.6735,0.7773,0.5025,0.1675,ablation
+2026-11-27 18:12:55,05_Feature_Ablation_BUN,NHANES - No lab tests,MLP,0.7522,0.0223,0.7879,0.4925,0.2721,0.9669,0.3828,0.1192,ablation
+2026-11-27 18:12:55,05_Feature_Ablation_BUN,NHANES - No lab tests,DNN,0.7768,0.0149,0.7958,0.5207,0.7415,0.705,0.4823,0.1896,ablation
+2026-11-27 18:12:55,05_Feature_Ablation_BUN,NHANES - No lab tests,TabNet,0.7569,0.0096,0.7842,0.4599,0.7415,0.6855,0.4688,0.2046,ablation
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,UCI -> UCI,Logistic Regression,0.994,0.0056,0.9733,0.9874,0.92,1.0,0.9583,0.059,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,UCI -> UCI,Random Forest,0.9912,0.0085,0.994,0.9966,0.94,0.9667,0.9592,0.0363,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,UCI -> UCI,XGBoost,0.9842,0.0151,0.992,0.9956,0.94,1.0,0.9691,0.0362,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,UCI -> UCI,MLP,0.9935,0.0063,0.982,0.9923,0.98,0.8667,0.9515,0.1065,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,UCI -> UCI,DNN,0.9946,0.0047,0.9773,0.9888,0.92,1.0,0.9583,0.049,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,UCI -> UCI,TabNet,0.9688,0.0216,0.928,0.9666,0.76,1.0,0.8636,0.1456,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,UCI -> NHANES,Logistic Regression,,,0.6977,0.4101,0.6837,0.5673,0.3757,0.3179,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,UCI -> NHANES,Random Forest,,,0.7076,0.3795,0.7449,0.538,0.3886,0.2708,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,UCI -> NHANES,XGBoost,,,0.693,0.36,0.6054,0.6471,0.3783,0.2837,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,UCI -> NHANES,MLP,,,0.7526,0.4567,0.8605,0.4387,0.3913,0.273,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,UCI -> NHANES,DNN,,,0.7119,0.348,0.7891,0.5079,0.3932,0.3576,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,UCI -> NHANES,TabNet,,,0.6707,0.3017,0.5646,0.6983,0.3856,0.2878,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,NHANES -> UCI,Logistic Regression,,,0.856,0.9351,0.78,0.8333,0.8298,0.1324,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,NHANES -> UCI,Random Forest,,,0.8453,0.9313,0.74,1.0,0.8506,0.1487,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,NHANES -> UCI,XGBoost,,,0.894,0.9475,0.76,0.8333,0.8172,0.1241,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,NHANES -> UCI,MLP,,,0.8687,0.9368,0.68,1.0,0.8095,0.1613,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,NHANES -> UCI,DNN,,,0.886,0.9469,0.8,0.8333,0.8421,0.1243,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,NHANES -> UCI,TabNet,,,0.8893,0.9469,0.82,0.8333,0.8542,0.1273,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,NHANES -> NHANES,Logistic Regression,0.7947,0.0112,0.788,0.5511,0.7007,0.7472,0.4928,0.177,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,NHANES -> NHANES,Random Forest,0.7984,0.0107,0.7982,0.5367,0.5306,0.8886,0.5217,0.133,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,NHANES -> NHANES,XGBoost,0.7931,0.0135,0.797,0.5571,0.6259,0.8066,0.5007,0.1553,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,NHANES -> NHANES,MLP,0.7984,0.0096,0.7974,0.5527,0.3231,0.9684,0.4408,0.1141,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,NHANES -> NHANES,DNN,0.8059,0.0091,0.7985,0.5637,0.7143,0.7713,0.5198,0.167,common features
+2026-11-27 18:17:14,07_Cross_Dataset_Evaluation,NHANES -> NHANES,TabNet,0.7909,0.0102,0.7966,0.5659,0.6973,0.754,0.4964,0.1783,common features

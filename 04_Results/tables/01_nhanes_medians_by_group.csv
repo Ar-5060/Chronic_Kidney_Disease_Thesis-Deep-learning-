@@ -1,0 +1,22 @@
+,no risk (0),CKD risk (1)
+age,46.0,65.0
+female,1.0,1.0
+race_eth,3.0,3.0
+income_poverty_ratio,2.31,1.91
+sbp,119.67,131.0
+dbp,73.33,73.67
+bmi,28.4,29.8
+waist_cm,98.0,103.9
+diabetes,0.0,0.0
+prediabetes_borderline,0.0,0.0
+hypertension,0.0,1.0
+bun,13.0,17.0
+glucose,92.0,99.0
+sodium,141.0,141.0
+potassium,4.1,4.1
+serum_albumin,4.1,4.0
+uric_acid,5.2,5.8
+hemoglobin,14.1,13.6
+hematocrit,41.9,40.7
+wbc,6.8,7.2
+rbc,4.73,4.6

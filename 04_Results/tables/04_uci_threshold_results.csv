@@ -1,0 +1,7 @@
+model,threshold (recall>=0.95),recall,specificity,f1,brier
+Logistic Regression,0.4308,0.98,1.0,0.9899,0.0123
+Random Forest,0.6881,0.94,1.0,0.9691,0.0112
+XGBoost,0.6823,1.0,1.0,1.0,0.0038
+MLP,0.5536,0.98,1.0,0.9899,0.0996
+DNN,0.4197,0.98,1.0,0.9899,0.0126
+TabNet,0.1439,0.92,1.0,0.9583,0.0698

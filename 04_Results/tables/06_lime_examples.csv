@@ -1,0 +1,25 @@
+case,SEQN,rule,weight
+true positive,120797,bun > 17.00,0.2102
+true positive,120797,age > 64.00,0.1539
+true positive,120797,diabetes=1,0.1144
+true positive,120797,glucose > 102.00,0.107
+true positive,120797,hypertension=1,0.0895
+true positive,120797,uric_acid > 6.30,0.085
+true positive,120797,income_poverty_ratio > 3.85,-0.06
+true positive,120797,hemoglobin <= 13.00,0.051
+false negative,109903,bun > 17.00,0.2181
+false negative,109903,diabetes=0,-0.1297
+false negative,109903,sbp > 132.67,0.0895
+false negative,109903,hypertension=1,0.0813
+false negative,109903,income_poverty_ratio > 3.85,-0.0639
+false negative,109903,female=0,-0.0571
+false negative,109903,50.00 < age <= 64.00,0.0516
+false negative,109903,waist_cm > 110.70,-0.0414
+true negative,109284,diabetes=0,-0.119
+true negative,109284,wbc > 8.30,0.0917
+true negative,109284,hypertension=0,-0.0879
+true negative,109284,11.00 < bun <= 14.00,-0.0635
+true negative,109284,female=1,0.0609
+true negative,109284,hemoglobin <= 13.00,0.0435
+true negative,109284,34.00 < age <= 50.00,-0.0412
+true negative,109284,uric_acid <= 4.30,-0.0406

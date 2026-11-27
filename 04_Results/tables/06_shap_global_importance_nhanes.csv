@@ -1,0 +1,22 @@
+,XGBoost,DNN,rank XGBoost,rank DNN
+age,0.0866,0.0689,1,1
+bun,0.0517,0.0543,2,2
+uric_acid,0.0419,0.027,3,7
+hypertension,0.032,0.0387,4,3
+glucose,0.0309,0.0212,5,9
+sbp,0.0286,0.0274,6,6
+wbc,0.0266,0.0128,7,13
+hematocrit,0.0214,0.0098,8,15
+diabetes,0.0204,0.0285,9,5
+race_eth,0.0196,0.016,10,11
+waist_cm,0.0192,0.0134,11,12
+female,0.0181,0.0314,12,4
+income_poverty_ratio,0.0175,0.0249,13,8
+bmi,0.0168,0.0062,14,20
+dbp,0.0141,0.0096,15,17
+serum_albumin,0.014,0.0097,16,16
+rbc,0.0137,0.0075,17,18
+potassium,0.0127,0.0118,18,14
+hemoglobin,0.0107,0.02,19,10
+sodium,0.0062,0.0075,20,19
+prediabetes_borderline,0.0013,0.004,21,21

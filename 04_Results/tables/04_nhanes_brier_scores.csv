@@ -1,0 +1,7 @@
+model,brier_raw,brier_isotonic,brier_baseline_prevalence
+Logistic Regression,0.1719,0.112,0.1483
+Random Forest,0.1274,0.1115,0.1483
+XGBoost,0.1463,0.11,0.1483
+MLP,0.1099,0.1109,0.1483
+DNN,0.1637,0.1092,0.1483
+TabNet,0.1767,0.1109,0.1483

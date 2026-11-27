@@ -1,0 +1,13 @@
+,UCI median,NHANES median,UCI % missing,NHANES % missing
+age,55.0,50.0,2.25,0.0
+dbp,80.0,73.67,3.0,9.07
+glucose,121.0,93.0,11.0,0.02
+blood_urea,42.0,29.96,4.75,0.02
+sodium,138.0,141.0,22.0,0.0
+potassium,4.4,4.1,22.5,0.1
+hemoglobin,12.65,14.0,13.0,0.05
+hematocrit,40.0,41.7,17.75,0.05
+wbc,8.0,6.9,26.5,0.05
+rbc,4.8,4.7,32.75,0.05
+hypertension,0.0,0.0,0.5,0.15
+diabetes,0.0,0.0,0.5,0.04

@@ -1,0 +1,4 @@
+case,SHAP top-5,LIME top-5,overlap
+true positive,"bun, uric_acid, hemoglobin, age, hematocrit","bun, age, diabetes, glucose, hypertension",2
+false negative,"hypertension, sbp, income_poverty_ratio, waist_cm, female","bun, diabetes, sbp, hypertension, income_poverty_ratio",3
+true negative,"hemoglobin, age, bun, uric_acid, hypertension","diabetes, wbc, hypertension, bun, female",2

@@ -1,0 +1,11 @@
+
+RQ1  Most relevant features (SHAP, NHANES XGBoost): age, bun, uric_acid, hypertension, glucose.
+RQ2  Best deep model: DNN — CV ROC-AUC 0.812, test ROC-AUC 0.815;
+     at the recall-target threshold: recall 0.806, specificity 0.636.
+RQ3  Best ML model: Random Forest — CV ROC-AUC 0.808. Difference DL − ML = +0.003
+     (compare with the CV standard deviation ≈ 0.017). Overall best by CV: DNN.
+RQ4  See 06_* figures: SHAP beeswarm/importance (global) and LIME cases (local); SHAP-LIME overlap in 06_shap_vs_lime_agreement.csv.
+RQ5  Cross-dataset ROC-AUC: UCI→NHANES 0.671–0.753
+     (within NHANES 0.788–0.798);
+     NHANES→UCI 0.845–0.894.
+Ablation: removing BUN changes test ROC-AUC by -0.012 on average; using no lab tests: -0.022.
