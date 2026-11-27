@@ -52,7 +52,7 @@ All paths are **relative**, so the project works wherever you put the folder.
 4. Open a terminal (*Terminal → New Terminal*, it is PowerShell) and run:
 
 ```powershell
-py -3.12 -m venv .venv                 # or: py -3.11 -m venv .venv
+py -m venv .venv                 # or: py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 pip install -r requirements.txt
@@ -86,7 +86,7 @@ The zip already contains the outputs of a full run, so you can read the results 
 
 ---
 
-## 4. Key design decisions (say these in your defence)
+## 4. Key design decisions
 
 | Decision | Why |
 |---|---|
