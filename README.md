@@ -1,4 +1,4 @@
-# Chronic Kidney Disease (CKD) Risk Screening – Thesis Workspace
+# Chronic Kidney Disease (CKD) Risk Screening
 
 **Thesis:** An Explainable Deep Learning-Based Framework for Early Chronic Kidney Disease (CKD) Risk Screening Using Clinical Data
 **Department:** Software Engineering · **Domain:** AI & Deep Learning · **Data:** UCI CKD + NHANES 2017–March 2020
